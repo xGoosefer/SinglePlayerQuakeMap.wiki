@@ -13,6 +13,9 @@
 - [Greece Map?](https://www.quaddicted.com/files/wads/dkt.zip)
 - ![Image](https://www.quaddicted.com/files/wads/dkt.zip_dkte2.wad.jpg)
 ***
+- [Washroom stuff maybe](https://www.quaddicted.com/files/wads/doom3_tex.zip)
+- ![Image](https://www.quaddicted.com/files/wads/doom3_tex.zip_doom3_washroom.wad.jpg)
+***
 # Real World Locations
 
 # Game References
