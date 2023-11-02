@@ -6,6 +6,9 @@
 
 - [Brick wall textures](https://www.quaddicted.com/files/wads/apocrypha.zip)
 - ![Image](https://www.quaddicted.com/files/wads/apocrypha.zip_apocrypha.wad.jpg)
+***
+- [Wood and doors](https://www.quaddicted.com/files/wads/blood_tiles.zip)
+- ![Image](https://www.quaddicted.com/files/wads/blood_tiles.zip_tiles.wad.jpg)
 
 # Real World Locations
 
