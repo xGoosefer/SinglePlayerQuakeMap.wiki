@@ -26,3 +26,9 @@ Below you will find two room designs in their earliest stage for the overall map
 7. The secret room contains more ammo for the nailgun and provides a new weapon in the form of the grenade launcher. There is also armor to help keep the player safe and more reinforced for the next rooms.
 8. The next area past the door has enemies flanking the player upon entry. Two knights come in from the north while one enforcer shoots from the south. Behind the enforcer are two rocket pick-ups for the grenade launcher, although they are useless if the player has not discovered that. The key lies on the north side of the room for the final door on this map. Once the player walks past the entrance to the final room, a hell knight will come out and attack the player.
 9. After the player gets the key and goes through the door, they can leave the camp and proceed to the next area.
+
+
+***
+# Blockout Walkthrough
+
+TODO: place blockout video here.
